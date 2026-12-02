@@ -187,6 +187,7 @@ dotnet run
 1. Безоплатна сертифікація [«Основи C# з Microsoft»](https://www.freecodecamp.org/ukrainian/learn/foundational-c-sharp-with-microsoft/) на освітній платформі [freeCodeCamp.org](https://www.freecodecamp.org/ukrainian/)
 2. Програма рівня Beginner від EPAM Campus: [Introduction to .NET](https://campus.epam.ua/ua/training/5526)
 3. Програма рівня Fundamentals від EPAM Campus: [.NET Development](https://campus.epam.com/en/skill/NET)
+4. [.NET освітня дорожня карта](https://campus.epam.ua/ua/skills-roadmap/NET) від EPAM Campus — орієнтир для вибору програм і планування навчання
 
 ### Корисні посилання
 
