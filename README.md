@@ -143,38 +143,25 @@
 
 ## 🛠 Встановлення середовища
 
-### Необхідне програмне забезпечення
+Для роботи потрібні **.NET 10 SDK**, середовище розробки та Git:
 
-**Для Windows:**
-- [Visual Studio Community Edition](https://visualstudio.microsoft.com/free-developer-offers/) (безкоштовна)
-- [.NET SDK](https://dotnet.microsoft.com/download) або новіша версія
-
-**Для macOS/Linux:**
-- [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/download)
-- Розширення C# для VS Code
-
-**Система контролю версій:**
-- [Git](https://git-scm.com/downloads)
-- Обліковий запис [GitHub](https://github.com/)
-
-### Швидкий старт
+| Платформа | Рекомендоване середовище |
+|-----------|--------------------------|
+| Windows | Visual Studio 2026 Community |
+| Windows / macOS / Linux | JetBrains Rider (безкоштовно для некомерційного використання) |
+| Windows / macOS / Linux | Visual Studio Code + C# Dev Kit |
 
 ```bash
-# Перевірка встановлення .NET
+# Перевірка встановлення .NET (має бути 10.x)
 dotnet --version
 
-# Створення нового проекту
+# Створення та запуск першого проєкту
 dotnet new console -n MyFirstProject
-
-# Перехід до папки проекту
 cd MyFirstProject
-
-# Запуск проекту
 dotnet run
 ```
 
-[📖 Детальніше про налаштування](docs/lectures/lecture-01.md#налаштування-середовища-розробки)
+[📖 Детальна інструкція: Visual Studio 2026, Rider, VS Code, Git, типові проблеми](docs/setup-environment.md)
 
 ---
 
