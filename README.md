@@ -175,11 +175,6 @@ dotnet run
 
 ### Ресурси
 
-- [🔖 Шпаргалки](resources/cheat-sheets/)
-  - [Синтаксис C#](resources/cheat-sheets/csharp-syntax.md)
-  - [Команди Git](resources/cheat-sheets/git-commands.md)
-  - [Гарячі клавіші Visual Studio](resources/cheat-sheets/visual-studio-shortcuts.md)
-
 - [⚙️ Налаштування середовища](docs/setup-environment.md)
   - [Visual Studio 2026 (Windows)](docs/setup-environment.md#-visual-studio-2026-community)
   - [JetBrains Rider (Windows, macOS, Linux)](docs/setup-environment.md#-jetbrains-rider)

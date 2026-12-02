@@ -51,14 +51,6 @@
 
 ## 📚 Додаткові матеріали
 
-### Корисні шпаргалки
-
-У розділі [Ресурси](../../resources/) ви знайдете:
-
-- [Шпаргалка з синтаксису C#](../../resources/cheat-sheets/csharp-syntax.md)
-- [Команди Git](../../resources/cheat-sheets/git-commands.md)
-- [Гарячі клавіші Visual Studio](../../resources/cheat-sheets/visual-studio-shortcuts.md)
-
 ### Гайди з налаштування
 
 - [Налаштування середовища: Visual Studio 2026 (Windows)](../setup-environment.md#-visual-studio-2026-community)
