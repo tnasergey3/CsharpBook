@@ -61,9 +61,9 @@
 
 ### Гайди з налаштування
 
-- [Налаштування середовища на Windows](../../resources/setup-guides/windows-setup.md)
-- [Налаштування середовища на macOS](../../resources/setup-guides/macos-setup.md)
-- [Налаштування середовища на Linux](../../resources/setup-guides/linux-setup.md)
+- [Налаштування середовища: Visual Studio 2026 (Windows)](../setup-environment.md#-visual-studio-2026-community)
+- [Налаштування середовища: JetBrains Rider (Windows, macOS, Linux)](../setup-environment.md#-jetbrains-rider)
+- [Налаштування середовища: Visual Studio Code](../setup-environment.md#-visual-studio-code)
 
 ---
 

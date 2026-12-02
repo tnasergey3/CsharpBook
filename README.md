@@ -180,10 +180,10 @@ dotnet run
   - [Команди Git](resources/cheat-sheets/git-commands.md)
   - [Гарячі клавіші Visual Studio](resources/cheat-sheets/visual-studio-shortcuts.md)
 
-- [⚙️ Гайди з налаштування](resources/setup-guides/)
-  - [Windows](resources/setup-guides/windows-setup.md)
-  - [macOS](resources/setup-guides/macos-setup.md)
-  - [Linux](resources/setup-guides/linux-setup.md)
+- [⚙️ Налаштування середовища](docs/setup-environment.md)
+  - [Visual Studio 2026 (Windows)](docs/setup-environment.md#-visual-studio-2026-community)
+  - [JetBrains Rider (Windows, macOS, Linux)](docs/setup-environment.md#-jetbrains-rider)
+  - [Visual Studio Code](docs/setup-environment.md#-visual-studio-code)
 
 ### Корисні посилання
 
