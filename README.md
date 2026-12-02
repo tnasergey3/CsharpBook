@@ -180,6 +180,14 @@ dotnet run
   - [JetBrains Rider (Windows, macOS, Linux)](docs/setup-environment.md#-jetbrains-rider)
   - [Visual Studio Code](docs/setup-environment.md#-visual-studio-code)
 
+### Рекомендовані ресурси для неформальної освіти
+
+*В залежності від ресурсу, можливе часткове або повне зарахування результатів студента з дисципліни «Програмування».*
+
+1. Безоплатна сертифікація [«Основи C# з Microsoft»](https://www.freecodecamp.org/ukrainian/learn/foundational-c-sharp-with-microsoft/) на освітній платформі [freeCodeCamp.org](https://www.freecodecamp.org/ukrainian/)
+2. Програма рівня Beginner від EPAM Campus: [Introduction to .NET](https://campus.epam.ua/ua/training/5526)
+3. Програма рівня Fundamentals від EPAM Campus: [.NET Development](https://campus.epam.com/en/skill/NET)
+
 ### Корисні посилання
 
 - [Офіційна документація Microsoft C#](https://learn.microsoft.com/uk-ua/dotnet/csharp/)
