@@ -247,8 +247,8 @@ dotnet run
 
 ## 📧 Контакти
 
-**Кафедра технологічної освіти та інформатики**  
-📧 Email: [tech.edu@chnpu.edu.ua](mailto:tech.edu@chnpu.edu.ua)
+**к.п.н., доц. Горчинський С.В.**  
+📧 Email: [tnasergey@gmail.com](mailto:tnasergey@gmail.com)
 
 ---
 
