@@ -244,4 +244,4 @@ public partial class ContactsPage : ContentPage
 
 ---
 
-[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../README.md)
+[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../../README.md)

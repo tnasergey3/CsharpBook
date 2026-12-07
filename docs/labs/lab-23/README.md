@@ -208,4 +208,4 @@ public partial class MainPage : ContentPage
 
 ---
 
-[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../README.md)
+[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../../README.md)
