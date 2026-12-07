@@ -249,4 +249,4 @@ public partial class ContactsViewModel : ObservableObject
 
 ---
 
-[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../README.md)
+[◀️ До змісту лабораторних](../README.md) | [◀️ На головну](../../../README.md)
