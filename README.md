@@ -247,12 +247,6 @@ dotnet run
 
 ## 📧 Контакти
 
-**Національний університет "Чернігівський колеліум" імені Т.Г. Шевченка**
-
-🏛️ Адреса: вул. Полуботка, 53, м. Чернігів, 14013, Україна  
-🌐 Веб-сайт: [chnpu55.edu.ua](https://chnpu55.edu.ua/)  
-📧 Email: [info@chnpu.edu.ua](mailto:info@chnpu.edu.ua)
-
 **Кафедра технологічної освіти та інформатики**  
 📧 Email: [tech.edu@chnpu.edu.ua](mailto:tech.edu@chnpu.edu.ua)
 
