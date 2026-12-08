@@ -256,7 +256,7 @@ flowchart LR
 - [Pro Git: Галуження в Git — Гілки у кількох словах](https://git-scm.com/book/uk/v2/Галуження-в-git-Гілки-у-кількох-словах)
 - [Pro Git: GitHub — Створення та налаштування облікового запису](https://git-scm.com/book/uk/v2/GitHub-Створення-та-налаштування-облікового-запису)
 - [Pro Git: GitHub — Супровід проєкту](https://git-scm.com/book/uk/v2/GitHub-Супроводжування-проєкту)
-- [GitHowTo: курс навчання Git українською](https://githowto.com/uk), уроки 18–42 (гілки, злиття, конфлікти, rebase, віддалені репозиторії)
+- [GitHowTo: курс навчання Git українською](https://githowto.com/uk), уроки 18–41 (гілки, злиття, конфлікти, rebase, віддалені репозиторії)
 - [GitHub Docs: About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)
 - [GitHub Docs: About forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)
 - [GitHub Desktop](https://desktop.github.com/)
