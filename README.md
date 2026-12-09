@@ -75,7 +75,9 @@
 | 3 | [Оператори](docs/lectures/lecture-03.md) | Арифметичні, логічні, порозрядні оператори |
 | 4 | [Керуючі оператори](docs/lectures/lecture-04.md) | if, switch, умовні конструкції |
 | 5 | [Цикли](docs/lectures/lecture-05.md) | for, while, do-while, foreach |
-| 6-8 | [Масиви та рядки](docs/lectures/lecture-06.md) | Одновимірні, багатовимірні масиви, робота з рядками |
+| 6 | [Одновимірні масиви](docs/lectures/lecture-06-1.md) | Масиви, ініціалізація, Length, foreach |
+| 7 | [Багатовимірні масиви](docs/lectures/lecture-06-2.md) | Двовимірні, ступінчасті масиви |
+| 8 | [Рядки](docs/lectures/lecture-06-3.md) | Тип string, методи обробки, незмінність рядків |
 | 9 | [Системи контролю версій. Основи Git](docs/lectures/lecture-09.md) | Контроль версій, Git, базові команди |
 | 10 | [Гілки, віддалені репозиторії, GitHub](docs/lectures/lecture-10.md) | Гілки, merge, rebase, GitHub |
 | 11 | [Класи, об'єкти і методи](docs/lectures/lecture-07.md) | Основи ООП, створення класів |
