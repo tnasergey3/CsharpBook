@@ -24,7 +24,7 @@
 
 Ознайомитися з теоретичними відомостями та виконати поставлені завдання:
 
-1. Опрацювати 11-29 розділи ресурсу [https://githowto.com/uk](https://githowto.com/uk) та додати результати виконання до звіту.
+1. Опрацювати 11-41 розділи ресурсу [https://githowto.com/uk](https://githowto.com/uk) та додати результати виконання до звіту.
 2. Створити обліковий запис в сервісі GitHub [https://github.com/](https://github.com/)
 3. Встановити GitHub Desktop [https://desktop.github.com/](https://desktop.github.com/)
 4. Використайте на прикладах GitHub Desktop.
